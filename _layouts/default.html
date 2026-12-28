@@ -26,14 +26,16 @@
         <p class="site-description">{{ site.description }}</p>
       {% endif %}
 
-      <nav class="sidebar-links">
-        {% if site.github_url %}
-          <a href="{{ site.github_url }}" class="btn btn-primary" target="_blank" rel="noopener">View on GitHub</a>
-        {% endif %}
-        {% if site.linkedin_url %}
-          <a href="{{ site.linkedin_url }}" class="btn btn-outline" target="_blank" rel="noopener">LinkedIn</a>
-        {% endif %}
-      </nav>
+    <nav class="sidebar-links">
+  <a href="#my-skills" class="btn btn-outline">My Skills</a>
+  <a href="#my-projects" class="btn btn-outline">My Projects</a>
+  {% if site.github_url %}
+    <a href="{{ site.github_url }}" class="btn btn-primary" target="_blank" rel="noopener">View on GitHub</a>
+  {% endif %}
+  {% if site.linkedin_url %}
+    <a href="{{ site.linkedin_url }}" class="btn btn-outline" target="_blank" rel="noopener">LinkedIn</a>
+  {% endif %}
+</nav>
 
       <footer class="sidebar-footer">
         <p>Hosted on GitHub Pages</p>
