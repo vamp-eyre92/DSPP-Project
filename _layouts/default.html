@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title | default: site.title }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <div class="wrapper">
+    <aside class="sidebar">
+      {% if site.show_avatar and site.avatar_url %}
+        <div class="avatar-wrap">
+          <img src="{{ site.avatar_url | relative_url }}" alt="{{ site.title }}" class="avatar">
+        </div>
+      {% endif %}
+
+      <h1 class="site-title">
+        <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      </h1>
+
+      {% if site.description %}
+        <p class="site-description">{{ site.description }}</p>
+      {% endif %}
+
+      <nav class="sidebar-links">
+        {% if site.github_url %}
+          <a href="{{ site.github_url }}" class="btn btn-primary" target="_blank" rel="noopener">View on GitHub</a>
+        {% endif %}
+        {% if site.linkedin_url %}
+          <a href="{{ site.linkedin_url }}" class="btn btn-outline" target="_blank" rel="noopener">LinkedIn</a>
+        {% endif %}
+      </nav>
+
+      <footer class="sidebar-footer">
+        <p>Hosted on GitHub Pages</p>
+      </footer>
+    </aside>
+
+    <main class="content">
+      {{ content }}
+    </main>
+  </div>
+</body>
+</html>
