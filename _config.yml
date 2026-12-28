@@ -1,5 +1,7 @@
 title: Data Science Portfolio
-#logo: /images/avatar.jpg
 description: BSc (Hons) Data Scientist Apprentice
-show_downloads: false
-theme: jekyll-theme-slate
+github_url: https://github.com/vamp-eyre92
+show_avatar: false
+avatar_url: images/profile.jpg
+# linkedin_url: https://www.linkedin.com/in/your-handle/
+theme:
