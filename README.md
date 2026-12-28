@@ -12,11 +12,11 @@ Rather than focusing solely on the technical output, I aim to demonstrate the co
 * SQL
 * Power BI / DAX
 * Excel
-* Data preparation and cleansing
 * Exploratory data analysis
 * Machine learning
 * NLP and text classification
 * Data visualisation
+* Data preparation and cleansing
 
 ## My Projects
 
