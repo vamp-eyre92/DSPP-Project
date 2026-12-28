@@ -22,8 +22,8 @@ Rather than focusing solely on the technical output, I aim to demonstrate the co
 
 ### A1 Northumberland Collision Analysis
 
-[![A1 Northumberland Collision Analysis](https://raw.githubusercontent.com/vamp-eyre92/DSPP-Project/main/images/A1%20Project%20Card.jpeg)](https://github.com/vamp-eyre92/DPP-A1-Project)
+[![A1 Northumberland Collision Analysis](https://raw.githubusercontent.com/vamp-eyre92/DSPP-Project/main/images/A1%20Project%20Card.jpeg)](https://github.com/vamp-eyre92/DSPP-A1-Project)
 
 This project looks at how road layout affects collision frequency, severity, and safety patterns on single and dual carriageway sections of the A1 in Northumberland. It brings together UK Department for Transport road safety and traffic flow data with spatial analysis, interactive mapping, and statistical testing.
 
-[View Project on GitHub](https://github.com/vamp-eyre92/DPP-A1-Project)
+[View Project on GitHub](https://github.com/vamp-eyre92/DSPP-A1-Project)
